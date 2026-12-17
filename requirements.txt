@@ -1,0 +1,13 @@
+# Python packages for scripts 01 and 04-09.
+#   pip install -r requirements.txt
+#
+# These are the versions used to check the repository (Python 3.13; numpy 2.5.1 needs
+# Python 3.12 or newer). The numerical results do not depend on them. Pixel-identical
+# figures do depend on the matplotlib version:
+#   matplotlib 3.11.0 -> Figs. S.4 and S.7 identical to the published files
+#   matplotlib 3.10.1 -> Fig. 1 identical to the published file, and Figs. 3, S.5 and S.6
+#                        identical to the files in figures/ (pip install matplotlib==3.10.1)
+# Other matplotlib versions can give small pixel differences.
+numpy==2.5.1
+pandas==3.0.3
+matplotlib==3.11.0

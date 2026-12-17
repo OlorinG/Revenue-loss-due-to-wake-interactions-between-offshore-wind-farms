@@ -1,0 +1,12 @@
+# Extra Python packages for the map in Fig. 2 (scripts/10_figure_2_wake_map.py).
+# cartopy is easiest to install with conda:
+#   conda create -n fig2 -c conda-forge python=3.8 matplotlib=3.4.3 cartopy=0.18.0 xarray=2022.11.0 netcdf4=1.5.7
+#
+# The published Fig. 2 is reproduced pixel for pixel with this environment
+# (Python 3.8.10, numpy 1.21.2, matplotlib 3.4.3, cartopy 0.18.0, shapely 1.7.1,
+# pyproj 3.5.0, xarray 2022.11.0, netCDF4 1.5.7). With matplotlib 3.9.1 and cartopy 0.23.0
+# the map looks the same, but about 1 % of the pixels differ.
+matplotlib
+cartopy
+xarray
+netCDF4
