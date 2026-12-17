@@ -2,7 +2,7 @@
 
 This repository contains all code and data needed to reproduce the results and figures of
 
-> Winters et al. (2026), *Revenue loss due to wake interactions between offshore wind farms
+> Winters et al. (2027), *Revenue loss due to wake interactions between offshore wind farms
 > scales at least proportionally with the energy loss*.
 
 The paper estimates how much revenue the existing Belgian offshore wind farm cluster
